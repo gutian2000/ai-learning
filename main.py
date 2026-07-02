@@ -14,7 +14,7 @@ from llama_index.core import Document
 from openai import OpenAI 
 
 # ========== 2. 配置 ==========
-API_KEY = "sk-e101abc17f4c428f8501351cffde8f49"  # ⚠️ 改成你的真实密钥
+API_KEY = "api"  # ⚠️ 改成你的真实密钥
 
 # 设置嵌入模型（用于将文本转为向量）
 Settings.embed_model = HuggingFaceEmbedding(
@@ -30,7 +30,7 @@ Settings.text_splitter = SentenceSplitter(
 # 设置LLM（用DeepSeek API）
 # Settings.llm = OpenAI(
 #     model="deepseek-v4-flash",
-#     api_key="sk-e101abc17f4c428f8501351cffde8f49",
+#     api_key="我的api",
 #     api_base="https://api.deepseek.com/v1",
 #     temperature=0.3
 # )

@@ -10,7 +10,7 @@ from llama_index.core.node_parser import SentenceSplitter
 from llama_index.embeddings.huggingface import HuggingFaceEmbedding
 
 # ========== 2. 配置 ==========
-API_KEY = "sk-e101abc17f4c428f8501351cffde8f49"
+API_KEY = "api"
 
 # 设置嵌入模型
 Settings.embed_model = HuggingFaceEmbedding(
